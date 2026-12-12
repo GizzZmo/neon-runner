@@ -1,0 +1,15 @@
+node_modules
+.vercel
+dist
+.nitro
+.output
+.env
+.env.*
+.grok
+screenshots
+artifacts
+.project_id
+.node_modules.lock
+*.log
+AGENTS.md
+attachments
